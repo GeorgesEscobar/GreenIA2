@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
+
 st.set_page_config(page_title="🌱 TP 2 – CodeCarbon Dashboard", layout="wide")
 st.title("🌱 TP 2 – Environmental Impact of ML Models")
 
